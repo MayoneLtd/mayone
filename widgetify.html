@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Widgetify: Lock &amp; Home Widget — Official App Download | Mayone</title>
+    <meta name="description" content="Download Widgetify: Lock &amp; Home Widget on Google Play. Discover 500+ aesthetic Bento widgets, 4K live wallpapers, customizable theme packs, vinyl player widgets, and interactive desktop pets.">
+    <meta name="keywords" content="Widgetify, Bento Widget, Lock Screen Widgets, Home Screen Widgets, Live Wallpaper, Aesthetic Themes, Vinyl Player Widget, Desktop Pets, Android Widget, Mayone">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mayone.vercel.app/widgetify">
+    <meta property="og:title" content="Widgetify: Lock &amp; Home Widget — Aesthetic Widgets &amp; Themes">
+    <meta property="og:description" content="Transform your Android screen with 500+ smart widgets, 4K ultra wallpapers, and aesthetic theme packs. Download free on Google Play.">
+    <meta property="og:image" content="https://mayone.vercel.app/widgetify_icon.png">
+
+    <link rel="icon" type="image/png" href="widgetify_icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :root {
+            --brand-primary: #6366f1;
+            --brand-gradient: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #ec4899 100%);
+            --brand-hero-bg: radial-gradient(circle at 50% 20%, rgba(99, 102, 241, 0.22) 0%, rgba(236, 72, 153, 0.08) 50%, transparent 80%);
+        }
+
+        .app-hero {
+            position: relative;
+            padding: 70px 24px 70px;
+            background: var(--brand-hero-bg);
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .app-hero-container {
+            max-width: 960px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .app-icon-wrapper {
+            width: 130px;
+            height: 130px;
+            margin: 0 auto 24px;
+            border-radius: 28px;
+            box-shadow: 0 20px 40px rgba(99, 102, 241, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.15);
+            overflow: hidden;
+            background: #0f172a;
+            transition: transform 0.4s var(--ease);
+        }
+
+        .app-icon-wrapper:hover {
+            transform: scale(1.05) rotate(-2deg);
+        }
+
+        .app-icon-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .app-badge-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 18px;
+            background: rgba(99, 102, 241, 0.15);
+            border: 1px solid rgba(99, 102, 241, 0.35);
+            border-radius: 999px;
+            color: #a5b4fc;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .app-title {
+            font-family: 'Fredoka', 'Inter', sans-serif;
+            font-size: clamp(2.4rem, 5.5vw, 3.8rem);
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            line-height: 1.15;
+            margin-bottom: 16px;
+            background: linear-gradient(180deg, #ffffff 40%, #e2e8f0 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .app-subtitle {
+            font-size: clamp(1.05rem, 2vw, 1.25rem);
+            color: var(--text-secondary);
+            max-width: 720px;
+            margin: 0 auto 32px;
+            line-height: 1.6;
+        }
+
+        .app-meta-stats {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 28px;
+            flex-wrap: wrap;
+            margin-bottom: 36px;
+            padding: 16px 24px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            width: fit-content;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .meta-stat {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .meta-stat .stat-val {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .meta-stat .stat-lbl {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .app-cta-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 24px;
+        }
+
+        .btn-google-play {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 28px;
+            background: #000;
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .btn-google-play:hover {
+            border-color: #6366f1;
+            transform: translateY(-2px);
+            box-shadow: 0 15px 30px rgba(99, 102, 241, 0.35);
+        }
+
+        .btn-google-play svg {
+            width: 28px;
+            height: 28px;
+            flex-shrink: 0;
+        }
+
+        .play-btn-text {
+            display: flex;
+            flex-direction: column;
+            text-align: left;
+            line-height: 1.1;
+        }
+
+        .play-btn-text .subtext {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #cbd5e1;
+        }
+
+        .play-btn-text .maintext {
+            font-size: 1.2rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+
+        /* Screenshot Showcase Reel */
+        .showcase-reel-section {
+            padding: 20px 0 50px;
+            overflow: hidden;
+        }
+
+        .showcase-reel {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            padding: 20px 24px 30px;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: thin;
+            scrollbar-color: rgba(99, 102, 241, 0.4) transparent;
+        }
+
+        .showcase-reel::-webkit-scrollbar {
+            height: 6px;
+        }
+
+        .showcase-reel::-webkit-scrollbar-thumb {
+            background: rgba(99, 102, 241, 0.4);
+            border-radius: 999px;
+        }
+
+        .showcase-item {
+            flex: 0 0 250px;
+            scroll-snap-align: center;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.08);
+            background: #0f172a;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .showcase-item:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 22px 45px rgba(99, 102, 241, 0.3), 0 0 0 1px rgba(99, 102, 241, 0.4);
+        }
+
+        .showcase-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        @media (min-width: 768px) {
+            .showcase-item {
+                flex: 0 0 270px;
+            }
+        }
+
+        .quick-nav-pills {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .nav-pill-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #a5b4fc;
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 9px 20px;
+            background: rgba(99, 102, 241, 0.12);
+            border: 1px solid rgba(99, 102, 241, 0.32);
+            border-radius: 999px;
+            transition: all 0.25s ease;
+            text-decoration: none;
+        }
+
+        .nav-pill-btn:hover {
+            background: rgba(99, 102, 241, 0.25);
+            border-color: #6366f1;
+            color: #fff;
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar scrolled">
+        <div class="nav-container">
+            <a href="/" class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8 32V12L20 24L32 12V32" stroke="url(#logo_grad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <defs>
+                        <linearGradient id="logo_grad" x1="8" y1="12" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#3b82f6"/>
+                            <stop offset="1" stop-color="#8b5cf6"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">Mayone</span>
+            </a>
+            <ul id="nav-menu" class="nav-links">
+                <li><a href="/#about">About</a></li>
+                <li><a href="/#expertise">What We Do</a></li>
+                <li><a href="/#products">Products</a></li>
+                <li><a href="/privacy-widgetify">Privacy Policy</a></li>
+                <li><a href="/terms-widgetify">Terms of Use</a></li>
+                <li><a href="/#contact" class="btn btn-outline btn-sm">Get in Touch</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- App Hero -->
+        <header class="app-hero">
+            <div class="app-hero-container">
+                <div class="app-icon-wrapper">
+                    <img src="widgetify_icon.png" alt="Widgetify: Lock &amp; Home Widget App Icon">
+                </div>
+
+                <div class="app-badge-pill">
+                    <span>✨ #1 All-in-One Bento Widgets &amp; Aesthetic Themes</span>
+                </div>
+
+                <h1 class="app-title">Widgetify: Lock &amp; Home Widget</h1>
+                <p class="app-subtitle">
+                    Personalize your Android device with 500+ smart Bento widgets, interactive dynamic tools, 4K ultra live wallpapers, aesthetic icon theme packs, and lively desktop pets.
+                </p>
+
+                <div class="app-meta-stats">
+                    <div class="meta-stat">
+                        <span class="stat-val">500+</span>
+                        <span class="stat-lbl">Smart Widgets</span>
+                    </div>
+                    <div class="stat-sep" style="width: 1px; height: 32px; background: var(--border);"></div>
+                    <div class="meta-stat">
+                        <span class="stat-val">4K HD</span>
+                        <span class="stat-lbl">Live Wallpapers</span>
+                    </div>
+                    <div class="stat-sep" style="width: 1px; height: 32px; background: var(--border);"></div>
+                    <div class="meta-stat">
+                        <span class="stat-val">1-Tap</span>
+                        <span class="stat-lbl">Theme Packs</span>
+                    </div>
+                    <div class="stat-sep" style="width: 1px; height: 32px; background: var(--border);"></div>
+                    <div class="meta-stat">
+                        <span class="stat-val">Live Sync</span>
+                        <span class="stat-lbl">Desktop Pets</span>
+                    </div>
+                </div>
+
+                <div class="app-cta-row">
+                    <a href="https://play.google.com/store/apps/details?id=com.mayone.widgetify" target="_blank" rel="noopener noreferrer" class="btn-google-play">
+                        <svg viewBox="0 0 512 512">
+                            <path fill="#4285F4" d="M32.5 28.5L260.8 256.8 32.5 485.1c-4.4-4.8-7-11.2-7-18.4V46.9c0-7.2 2.6-13.6 7-18.4z"/>
+                            <path fill="#FBBC04" d="M344.6 172.9L260.8 256.8l83.8 83.9 98.7-56.9c16.3-9.4 16.3-24.8 0-34.2l-98.7-56.7z"/>
+                            <path fill="#EA4335" d="M32.5 28.5l228.3 228.3 83.8-83.9L108.8 38.6C89.6 27.5 56.4 22.1 32.5 28.5z"/>
+                            <path fill="#34A853" d="M32.5 485.1c23.9 6.4 57.1 1 76.3-10.1l235.8-134.3-83.8-83.9L32.5 485.1z"/>
+                        </svg>
+                        <div class="play-btn-text">
+                            <span class="subtext">Get It On</span>
+                            <span class="maintext">Google Play</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="quick-nav-pills">
+                    <a href="/privacy-widgetify" class="nav-pill-btn">
+                        <span>🛡️ Privacy Policy &rarr;</span>
+                    </a>
+                    <a href="/terms-widgetify" class="nav-pill-btn">
+                        <span>📄 Terms of Use &rarr;</span>
+                    </a>
+                </div>
+
+                <p style="font-size: 0.85rem; color: var(--text-tertiary);">
+                    Compatible with Android phones &amp; tablets. Safe and verified by Google Play Protect.
+                </p>
+            </div>
+        </header>
+
+        <!-- Screenshot Reel -->
+        <section class="showcase-reel-section">
+            <div style="text-align: center; max-width: 650px; margin: 0 auto 20px; padding: 0 24px;">
+                <p class="eyebrow">Visual Experience</p>
+                <h2 style="font-family: 'Fredoka', 'Inter', sans-serif;">Crafted for Ultimate Personalization</h2>
+            </div>
+            <div class="showcase-reel">
+                <div class="showcase-item">
+                    <img src="assets/widgetify_screenshots/01_500_bento_smart_widgets_1080x1920.png" alt="500+ Bento Smart Widgets" loading="lazy">
+                </div>
+                <div class="showcase-item">
+                    <img src="assets/widgetify_screenshots/02_live_sync_interactive_1080x1920.png" alt="Live Sync &amp; Interactive Widgets" loading="lazy">
+                </div>
+                <div class="showcase-item">
+                    <img src="assets/widgetify_screenshots/03_1tap_aesthetic_themes_1080x1920.png" alt="1-Tap Aesthetic Themes" loading="lazy">
+                </div>
+                <div class="showcase-item">
+                    <img src="assets/widgetify_screenshots/04_customize_widget_detail_1080x1920.png" alt="Deep Customization Studio" loading="lazy">
+                </div>
+                <div class="showcase-item">
+                    <img src="assets/widgetify_screenshots/05_4k_ultra_hd_wallpapers_1080x1920.png" alt="4K Ultra HD &amp; Live Wallpapers" loading="lazy">
+                </div>
+                <div class="showcase-item">
+                    <img src="assets/widgetify_screenshots/06_ringtone_statusbar_pets_1080x1920.png" alt="Desktop Pets &amp; Status Bar Ringtones" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Highlights Grid -->
+        <section id="features" style="padding: 40px 0;">
+            <div style="text-align: center; max-width: 650px; margin: 0 auto 30px; padding: 0 24px;">
+                <p class="eyebrow">Key Features</p>
+                <h2 style="font-family: 'Fredoka', 'Inter', sans-serif;">Everything You Need in One Place</h2>
+                <p class="section-desc">Experience fluid animations, rich Bento grids, and boundless creative freedom right on your home screen.</p>
+            </div>
+
+            <div class="app-features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-bubble">🧩</div>
+                    <h3>500+ Bento &amp; Smart Widgets</h3>
+                    <p>Choose from an extensive gallery of flip clocks, analog dials, calendar views, dynamic battery rings, weather radars, photo carousels, and inspirational quotes.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-bubble">🎵</div>
+                    <h3>Vinyl Music &amp; Live Interactive Tools</h3>
+                    <p>Enjoy retro vinyl player widgets with spinning records that react to your music, interactive toggle switches, quick app launchers, and habit tracking counters.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-bubble">🎨</div>
+                    <h3>1-Tap Aesthetic Theme Packs</h3>
+                    <p>Revamp your entire setup in seconds. Explore expertly curated themes where matching wallpapers, widgets, and app icons blend together seamlessly.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-bubble">🌌</div>
+                    <h3>4K Ultra HD &amp; Live Wallpapers</h3>
+                    <p>Access thousands of high-definition static and motion wallpapers across anime, minimalist, depth effect, cyberpunk, pastel, and dark AMOLED categories.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-bubble">🛠️</div>
+                    <h3>Deep Customization Studio</h3>
+                    <p>Fine-tune every single element: modify fonts, color gradients, frosted glass blur, translucency, corner roundness, and border accents to match your vibe.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-bubble">🐾</div>
+                    <h3>Desktop Pets &amp; Charging Effects</h3>
+                    <p>Adopt charming interactive animated desktop companions that respond to your touches, accompanied by stunning futuristic charging animations.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Specifications Table -->
+        <section id="specs" style="padding: 20px 24px 60px;">
+            <div style="text-align: center; max-width: 600px; margin: 0 auto 20px;">
+                <p class="eyebrow">App Specifications</p>
+                <h2 style="font-family: 'Fredoka', 'Inter', sans-serif; font-size: 1.8rem;">Technical Details</h2>
+            </div>
+            <table class="spec-table" style="max-width: 720px; margin: 0 auto; width: 100%;">
+                <tbody>
+                    <tr>
+                        <td>App Title</td>
+                        <td>Widgetify: Lock &amp; Home Widget</td>
+                    </tr>
+                    <tr>
+                        <td>Package Name</td>
+                        <td><code>com.mayone.widgetify</code></td>
+                    </tr>
+                    <tr>
+                        <td>Developer / Entity</td>
+                        <td>Mayone Co., Ltd.</td>
+                    </tr>
+                    <tr>
+                        <td>Category</td>
+                        <td>Personalization / Tools</td>
+                    </tr>
+                    <tr>
+                        <td>Operating System</td>
+                        <td>Android 7.0 (API 24) and up</td>
+                    </tr>
+                    <tr>
+                        <td>Content Rating</td>
+                        <td>Rated for 3+ (Suitable for all ages)</td>
+                    </tr>
+                    <tr>
+                        <td>Interactive Elements</td>
+                        <td>Digital Purchases &amp; In-App VIP Subscriptions</td>
+                    </tr>
+                    <tr>
+                        <td>Privacy Policy</td>
+                        <td><a href="/privacy-widgetify" style="color: #818cf8; text-decoration: underline;">View Widgetify Privacy Policy</a></td>
+                    </tr>
+                    <tr>
+                        <td>Terms of Use</td>
+                        <td><a href="/terms-widgetify" style="color: #818cf8; text-decoration: underline;">View Widgetify Terms of Use</a></td>
+                    </tr>
+                    <tr>
+                        <td>Official Store Link</td>
+                        <td><a href="https://play.google.com/store/apps/details?id=com.mayone.widgetify" target="_blank" style="color: #60a5fa; text-decoration: underline;">Open on Google Play Store</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Final Download CTA -->
+        <section style="padding: 0 24px 80px;">
+            <div class="download-box">
+                <h2>Make Your Android Truly Yours</h2>
+                <p style="color: var(--text-secondary); max-width: 540px; margin: 0 auto 30px; font-size: 1.05rem;">
+                    Download Widgetify today to unlock the full potential of your home and lock screen with beautiful widgets and themes.
+                </p>
+                <a href="https://play.google.com/store/apps/details?id=com.mayone.widgetify" target="_blank" rel="noopener noreferrer" class="btn-google-play">
+                    <svg viewBox="0 0 512 512">
+                        <path fill="#4285F4" d="M32.5 28.5L260.8 256.8 32.5 485.1c-4.4-4.8-7-11.2-7-18.4V46.9c0-7.2 2.6-13.6 7-18.4z"/>
+                        <path fill="#FBBC04" d="M344.6 172.9L260.8 256.8l83.8 83.9 98.7-56.9c16.3-9.4 16.3-24.8 0-34.2l-98.7-56.7z"/>
+                        <path fill="#EA4335" d="M32.5 28.5l228.3 228.3 83.8-83.9L108.8 38.6C89.6 27.5 56.4 22.1 32.5 28.5z"/>
+                        <path fill="#34A853" d="M32.5 485.1c23.9 6.4 57.1 1 76.3-10.1l235.8-134.3-83.8-83.9L32.5 485.1z"/>
+                    </svg>
+                    <div class="play-btn-text">
+                        <span class="subtext">Get It On</span>
+                        <span class="maintext">Google Play</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-bottom" style="border: none; padding-top: 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+                <p>&copy; 2026 Mayone Co., Ltd. All rights reserved.</p>
+                <div style="display: flex; gap: 20px;">
+                    <a href="/" style="color: var(--text-secondary); font-size: 0.9rem;">Home</a>
+                    <a href="/privacy-widgetify" style="color: var(--text-secondary); font-size: 0.9rem;">Widgetify Privacy</a>
+                    <a href="/terms-widgetify" style="color: var(--text-secondary); font-size: 0.9rem;">Widgetify Terms</a>
+                    <a href="/privacy" style="color: var(--text-secondary); font-size: 0.9rem;">General Privacy</a>
+                    <a href="/terms" style="color: var(--text-secondary); font-size: 0.9rem;">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
