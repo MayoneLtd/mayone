@@ -1,3 +1,105 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/play",
+      "destination": "/play.html"
+    },
+    {
+      "source": "/game",
+      "destination": "/play.html"
+    },
+    {
+      "source": "/gocolor",
+      "destination": "/gocolor.html"
+    },
+    {
+      "source": "/hertzia",
+      "destination": "/hertzia.html"
+    },
+    {
+      "source": "/privacy/hertzia",
+      "destination": "/privacy-hertzia.html"
+    },
+    {
+      "source": "/privacy-hertzia",
+      "destination": "/privacy-hertzia.html"
+    },
+    {
+      "source": "/hertzia-privacy",
+      "destination": "/privacy-hertzia.html"
+    },
+    {
+      "source": "/noaa",
+      "destination": "/noaa.html"
+    },
+    {
+      "source": "/noaa-weather",
+      "destination": "/noaa.html"
+    },
+    {
+      "source": "/privacy-noaa",
+      "destination": "/privacy-noaa.html"
+    },
+    {
+      "source": "/privacy/noaa",
+      "destination": "/privacy-noaa.html"
+    },
+    {
+      "source": "/noaa-privacy",
+      "destination": "/privacy-noaa.html"
+    },
+    {
+      "source": "/widgetify",
+      "destination": "/widgetify.html"
+    },
+    {
+      "source": "/privacy-widgetify",
+      "destination": "/privacy-widgetify.html"
+    },
+    {
+      "source": "/privacy/widgetify",
+      "destination": "/privacy-widgetify.html"
+    },
+    {
+      "source": "/widgetify-privacy",
+      "destination": "/privacy-widgetify.html"
+    },
+    {
+      "source": "/terms-widgetify",
+      "destination": "/terms-widgetify.html"
+    },
+    {
+      "source": "/terms/widgetify",
+      "destination": "/terms-widgetify.html"
+    },
+    {
+      "source": "/widgetify-terms",
+      "destination": "/terms-widgetify.html"
+    },
+    {
+      "source": "/privacy-officetools",
+      "destination": "/privacy-officetools.html"
+    },
+    {
+      "source": "/privacy/officetools",
+      "destination": "/privacy-officetools.html"
+    },
+    {
+      "source": "/officetools-privacy",
+      "destination": "/privacy-officetools.html"
+    },
+    {
+      "source": "/terms-officetools",
+      "destination": "/terms-officetools.html"
+    },
+    {
+      "source": "/terms/officetools",
+      "destination": "/terms-officetools.html"
+    },
+    {
+      "source": "/officetools-terms",
+      "destination": "/terms-officetools.html"
+    }
+  ]
 }
